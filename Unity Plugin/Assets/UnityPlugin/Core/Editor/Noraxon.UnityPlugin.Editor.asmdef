@@ -1,0 +1,22 @@
+{
+    "name": "Noraxon.UnityPlugin.Editor",
+    "rootNamespace": "Noraxon.UnityPlugin.Editor",
+    "references": [
+        "Noraxon.UnityPlugin",
+        "Unity.LiveCapture",
+        "Unity.LiveCapture.Editor",
+        "Unity.LiveCapture.Mocap",
+        "Unity.LiveCapture.Mocap.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

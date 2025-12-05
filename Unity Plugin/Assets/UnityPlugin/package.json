@@ -1,0 +1,17 @@
+{
+  "name": "com.noraxon.unityplugin",
+  "displayName": "Unity Plugin",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Live data streaming into the Unity using MR-4.2 or higher",
+  "dependencies": {
+    "com.unity.live-capture": "4.0.1"
+  },
+  "samples": [
+    {
+      "displayName": "Live Streaming Demo",
+      "description": "Sample contains the Demo of IMU and EMG data Live Streaming",
+      "path": "Samples/Live Streaming Demo"
+    }
+  ]
+}
